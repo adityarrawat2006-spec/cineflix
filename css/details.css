@@ -1,0 +1,139 @@
+/* ===== Movie Details page ===== */
+.details-hero {
+  position: relative;
+  min-height: 82vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.details-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.details-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, rgba(0, 0, 0, .92), rgba(0, 0, 0, .55)), linear-gradient(to top, var(--black), transparent 40%);
+}
+
+.details-inner {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  gap: 44px;
+  align-items: center;
+  padding: 50px 4%;
+}
+
+.details-poster {
+  width: 280px;
+  border-radius: 10px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, .8);
+  flex-shrink: 0;
+}
+
+.details-text {
+  max-width: 640px;
+}
+
+.details-text h1 {
+  font-size: clamp(2.4rem, 6vw, 4rem);
+  line-height: 1.1;
+  margin-bottom: 14px;
+}
+
+.facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  align-items: center;
+  color: var(--muted);
+  margin-bottom: 16px;
+}
+
+.details-text>p {
+  margin-bottom: 26px;
+  font-size: 1.05rem;
+}
+
+.cast-section {
+  padding: 30px 4% 10px;
+}
+
+.cast-section h2 {
+  font-size: 1.35rem;
+  margin: 10px 0 16px;
+  border-left: 4px solid var(--red);
+  padding-left: 12px;
+}
+
+.cast-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+  margin-bottom: 26px;
+}
+
+.cast-list li {
+  display: grid;
+  grid-template-columns: 52px 1fr;
+  column-gap: 14px;
+  align-items: center;
+  background: var(--grey);
+  padding: 12px;
+  border-radius: 8px;
+  transition: background .25s, transform .25s;
+}
+
+.cast-list li:hover {
+  background: var(--grey-light);
+  transform: translateY(-3px);
+}
+
+.avatar {
+  grid-row: span 2;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: var(--red);
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  font-size: 1.3rem;
+}
+
+.cast-list em {
+  color: var(--muted);
+  font-size: .88rem;
+  font-style: normal;
+}
+
+.crew {
+  color: var(--muted);
+}
+
+.crew strong {
+  color: var(--text);
+}
+
+@media (max-width: 768px) {
+  .details-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .details-poster {
+    width: 200px;
+  }
+
+  .facts,
+  .btn-group {
+    justify-content: center;
+  }
+}

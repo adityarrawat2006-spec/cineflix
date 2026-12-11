@@ -1,0 +1,140 @@
+/* ===== Movies, TV Shows and My List pages ===== */
+.page {
+  padding: 40px 4% 0;
+}
+
+.page-title {
+  font-size: 2.2rem;
+  margin-bottom: 8px;
+}
+
+.page-sub {
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+
+/* Search bar */
+.search-bar {
+  display: flex;
+  gap: 10px;
+  max-width: 640px;
+  margin: 18px 0 24px;
+}
+
+.search-bar input {
+  flex: 1;
+  padding: 13px 18px;
+  border-radius: 6px;
+  border: 1px solid var(--grey-light);
+  background: var(--grey);
+  color: #fff;
+  font: inherit;
+  transition: border-color .25s;
+}
+
+.search-bar input:focus {
+  outline: none;
+  border-color: var(--red);
+}
+
+/* Genre navigation */
+.genre-nav {
+  position: sticky;
+  top: 66px;
+  z-index: 50;
+  background: var(--black);
+  padding: 10px 0;
+  margin-bottom: 10px;
+}
+
+.genre-nav ul {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+}
+
+.genre-nav a {
+  display: block;
+  white-space: nowrap;
+  padding: 8px 20px;
+  border-radius: 30px;
+  border: 1px solid var(--grey-light);
+  color: var(--muted);
+  transition: all .25s;
+}
+
+.genre-nav a:hover {
+  background: var(--red);
+  border-color: var(--red);
+  color: #fff;
+}
+
+/* Responsive grid */
+.genre-section {
+  padding-top: 24px;
+  scroll-margin-top: 130px;
+}
+
+.genre-section h2 {
+  font-size: 1.4rem;
+  margin-bottom: 14px;
+  border-left: 4px solid var(--red);
+  padding-left: 12px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 22px;
+}
+
+.grid .card:hover {
+  transform: translateY(-6px) scale(1.04);
+}
+
+/* My List: remove button */
+.btn-remove {
+  display: block;
+  text-align: center;
+  padding: 9px;
+  font-weight: 600;
+  font-size: .9rem;
+  background: var(--grey-light);
+  color: #fff;
+  transition: background .25s;
+}
+
+.btn-remove:hover {
+  background: var(--red);
+}
+
+/* TV page: page wrapper inside main needs no extra top padding */
+.hero+.row-section {
+  padding-top: 10px;
+}
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 16px;
+  }
+
+  .genre-nav {
+    top: 100px;
+  }
+
+  .genre-section {
+    scroll-margin-top: 160px;
+  }
+}
+
+@media (max-width: 480px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .search-bar {
+    flex-direction: column;
+  }
+}

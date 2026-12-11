@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movies | Cineflix</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/movies.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html"><img src="images/logo.png" alt="Cineflix"></a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="movies.html" class="active">Movies</a></li>
+        <li><a href="tvshows.html">TV Shows</a></li>
+        <li><a href="mylist.html">My List</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-red btn-small" href="login.html">Login</a>
+  </header>
+  <main class="page">
+    <h1 class="page-title">Movies</h1>
+    <form class="search-bar" action="#" method="get">
+      <input type="search" name="q" placeholder="Search movies, actors, genres" aria-label="Search movies">
+      <button class="btn btn-red" type="submit">Search</button>
+    </form>
+    <nav class="genre-nav" aria-label="Genres">
+      <ul>
+        <li><a href="#action">Action</a></li>
+        <li><a href="#comedy">Comedy</a></li>
+        <li><a href="#romance">Romance</a></li>
+        <li><a href="#horror">Horror</a></li>
+        <li><a href="#thriller">Thriller</a></li>
+        <li><a href="#sci-fi">Sci-Fi</a></li>
+        <li><a href="#adventure">Adventure</a></li>
+      </ul>
+    </nav>
+    <section class="genre-section" id="action">
+      <h2>Action</h2>
+      <div class="grid">
+        <article class="card">
+          <a href="details.html"><img src="images/movies/iron-horizon.jpg" alt="Iron Horizon poster" loading="lazy">
+            <div class="card-info">
+              <h3>Iron Horizon</h3>
+              <p class="rating">&#9733; 8.1</p>
+            </div>
+          </a>
+        </article>
+        <article class="card">
+          <a href="details.html"><img src="images/movies/steel-tempest.jpg" alt="Steel Tempest poster" loading="lazy">
+            <div class="card-info">
+              <h3>Steel Tempest</h3>
+              <p class="rating">&#9733; 7.6</p>
+            </div>
+          </a>
+        </article>
+        <article class="card">
+          <a href="details.html"><img src="images/movies/last-stand.jpg" alt="Last Stand poster" loading="lazy">
+            <div class="card-info">
+              <h3>Last Stand</h3>
+              <p class="rating">&#9733; 7.9</p>
+            </div>
+          </a>
+        </article>
+        <article class="card">
+          <a href="details.html"><img src="images/movies/crimson-run.jpg" alt="Crimson Run poster" loading="lazy">
+            <div class="card-info">
+              <h3>Crimson Run</h3>
+              <p class="rating">&#9733; 7.2</p>
+            </div>
+          </a>
+        </article>
+      </div>
+    </section>
+    <section class="genre-section" id="comedy">
+      <h2>Comedy</h2>
+      <div class="grid">
+        <article class="card">
+          <a href="details.html"><img src="images/movies/wrong-wedding.jpg" alt="Wrong Wedding poster" loading="lazy">
+            <div class="card-info">
+              <h3>Wrong Wedding</h3>
+              <p class="rating">&#9733; 7.0</p>
+            </div>
+          </a>
+        </article>
+        <article class="card">
+          <a href="details.html"><img src="images/movies/office-chaos.jpg" alt="Office Chaos poster" loading="lazy">
+            <div class="card-info">
+              <h3>Office Chaos</h3>
+              <p class="rating">&#9733; 6.8</p>
+            </div>
+          </a>
+        </article>
+        <article class="card">
+          <a href="details.html"><img src="images/movies/lucky-break.jpg" alt="Lucky Break poster" loading="lazy">
+            <div class="card-info">
+              <h3>Lucky Break</h3>
+              <p class="rating">&#9733; 7.4</p>
+            </div>
+          </a>
+        </article>
+        <article class="card">
+          <a href="details.html"><img src="images/movies/dad-mode.jpg" alt="Dad Mode poster" loading="lazy">
+            <div class="card-info">
+              <h3>Dad Mode</h3>
+              <p class="rating">&#9733; 6.9</p>
+            </div>
+          </a>
+        </article>
+      </div>
+    </section>
+    <section class="genre-section" id="romance">
+      <h2>Romance</h2>
+      <div class="grid">
+        <article class="card">
+          <a href="details.html"><img src="images/movies/paper-hearts.jpg" alt="Paper Hearts poster" loading="lazy">
+            <div class="card-info">
+              <h3>Paper Hearts</h3>
+              <p class="rating">&#9733; 7.5</p>
+            </div>
+          </a>
+        </article>
+        <article class="card">
+          <a href="details.html"><img src="images/movies/monsoon-letters.jpg" alt="Monsoon Letters poster"
+              loading="lazy">
+            <div class="card-info">
+              <h3>Monsoon Letters</h3>
+              <p class="rating">&#9733; 8.0</p>
+            </div>
+          </a>
+        </article>
+        <article class="card">
+          <a href="details.html"><img src="images/movies/second-spring.jpg" alt="Second Spring poster" loading="lazy">
+            <div class="card-info">
+              <h3>Second Spring</h3>
+              <p class="rating">&#9733; 7.3</p>
+            </div>
+          </a>
+        </article>
+        <article class="card">
+          <a href="details.html"><img src="images/movies/midnight-cafe.jpg" alt="Midnight Cafe poster" loading="lazy">
+            <div class="card-info">
+              <h3>Midnight Cafe</h3>
+              <p class="rating">&#9733; 7.7</p>
+            </div>
+          </a>
+        </article>
+      </div>
+    </section>
+    <section class="genre-section" id="horror">
+      <h2>Horror</h2>
+      <div class="grid">
+        <article class="card">
+          <a href="details.html"><img src="images/movies/the-hollow.jpg" alt="The Hollow poster" loading="lazy">
+            <div class="card-info">
+              <h3>The Hollow</h3>
+              <p class="rating">&#9733; 7.1</p>
+            </div>
+          </a>
+        </article>
+        <article class="card">
+          <a href="details.html"><img src="images/movies/whisper-hall.jpg" alt="Whisper Hall poster" loading="lazy">
+            <div class="card-info">
+              <h3>Whisper Hall</h3>
+              <p class="rating">&#9733; 6.9</p>
+            </div>
+          </a>
+        </article>
+        <article class="card">
+          <a href="details.html"><img src="images/movies/dark-basement.jpg" alt="Dark Basement poster" loading="lazy">
+            <div class="card-info">
+              <h3>Dark Basement</h3>
+              <p class="rating">&#9733; 7.4</p>
+            </div>
+          </a>
+        </article>
+        <article class="card">
+          <a href="details.html"><img src="images/movies/night-shift.jpg" alt="Night Shift poster" loading="lazy">
+            <div class="card-info">
+              <h3>Night Shift</h3>
+              <p class="rating">&#9733; 6.7</p>
+            </div>
+          </a>
+        </article>
+      </div>
+    </section>
+    <section class="genre-section" id="thriller">
+      <h2>Thriller</h2>
+      <div class="grid">
+        <article class="card">
+          <a href="details.html"><img src="images/movies/blind-alibi.jpg" alt="Blind Alibi poster" loading="lazy">
+            <div class="card-info">
+              <h3>Blind Alibi</h3>
+              <p class="rating">&#9733; 8.2</p>
+            </div>
+          </a>
+        </article>
+        <article class="card">
+          <a href="details.html"><img src="images/movies/cold-trail.jpg" alt="Cold Trail poster" loading="lazy">
+            <div class="card-info">
+              <h3>Cold Trail</h3>
+              <p class="rating">&#9733; 7.8</p>
+            </div>
+          </a>
+        </article>
+        <article class="card">
+          <a href="details.html"><img src="images/movies/the-informant.jpg" alt="The Informant poster" loading="lazy">
+            <div class="card-info">
+              <h3>The Informant</h3>
+              <p class="rating">&#9733; 7.5</p>
+            </div>
+          </a>
+        </article>
+        <article class="card">
+          <a href="details.html"><img src="images/movies/zero-witness.jpg" alt="Zero Witness poster" loading="lazy">
+            <div class="card-info">
+              <h3>Zero Witness</h3>
+              <p class="rating">&#9733; 8.0</p>
+            </div>
+          </a>
+        </article>
+      </div>
+    </section>
+    <section class="genre-section" id="sci-fi">
+      <h2>Sci-Fi</h2>
+      <div class="grid">
+        <article class="card">
+          <a href="details.html"><img src="images/movies/orbit-zero.jpg" alt="Orbit Zero poster" loading="lazy">
+            <div class="card-info">
+              <h3>Orbit Zero</h3>
+              <p class="rating">&#9733; 8.4</p>
+            </div>
+          </a>
+        </article>
+        <article class="card">
+          <a href="details.html"><img src="images/movies/neon-genesis-city.jpg" alt="Neon Genesis City poster"
+              loading="lazy">
+            <div class="card-info">
+              <h3>Neon Genesis City</h3>
+              <p class="rating">&#9733; 7.9</p>
+            </div>
+          </a>
+        </article>
+        <article class="card">
+          <a href="details.html"><img src="images/movies/starlight-drift.jpg" alt="Starlight Drift poster"
+              loading="lazy">
+            <div class="card-info">
+              <h3>Starlight Drift</h3>
+              <p class="rating">&#9733; 8.1</p>
+            </div>
+          </a>
+        </article>
+        <article class="card">
+          <a href="details.html"><img src="images/movies/quantum-door.jpg" alt="Quantum Door poster" loading="lazy">
+            <div class="card-info">
+              <h3>Quantum Door</h3>
+              <p class="rating">&#9733; 7.6</p>
+            </div>
+          </a>
+        </article>
+      </div>
+    </section>
+    <section class="genre-section" id="adventure">
+      <h2>Adventure</h2>
+      <div class="grid">
+        <article class="card">
+          <a href="details.html"><img src="images/movies/lost-compass.jpg" alt="Lost Compass poster" loading="lazy">
+            <div class="card-info">
+              <h3>Lost Compass</h3>
+              <p class="rating">&#9733; 7.7</p>
+            </div>
+          </a>
+        </article>
+        <article class="card">
+          <a href="details.html"><img src="images/movies/jungle-gold.jpg" alt="Jungle Gold poster" loading="lazy">
+            <div class="card-info">
+              <h3>Jungle Gold</h3>
+              <p class="rating">&#9733; 7.2</p>
+            </div>
+          </a>
+        </article>
+        <article class="card">
+          <a href="details.html"><img src="images/movies/sea-of-embers.jpg" alt="Sea of Embers poster" loading="lazy">
+            <div class="card-info">
+              <h3>Sea of Embers</h3>
+              <p class="rating">&#9733; 8.0</p>
+            </div>
+          </a>
+        </article>
+        <article class="card">
+          <a href="details.html"><img src="images/movies/summit-rush.jpg" alt="Summit Rush poster" loading="lazy">
+            <div class="card-info">
+              <h3>Summit Rush</h3>
+              <p class="rating">&#9733; 7.5</p>
+            </div>
+          </a>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; 2026 Cineflix. Built with HTML5 and CSS3 only.</p>
+    <p><a href="index.html">Home</a> <a href="movies.html">Movies</a> <a href="tvshows.html">TV Shows</a> <a
+        href="mylist.html">My List</a></p>
+  </footer>
+</body>
+
+</html>
